@@ -1,0 +1,33 @@
+Name: Florance Margareth L. Amborong                       BSIT - 3A
+
+
+Link = https://github.com/florance36/Printzy---Printing-Shop-Management-System.git
+
+
+
+									Printzy - Printing Shop Management System
+
+
+1. Overview
+The application should automate all processes in the printing system, helping the printing shop manage orders and calculations in an organized way. 
+The system will be developed using FastAPI and will temporarily store order data without using a database.
+
+2. Problem Statement
+The client faces problems regarding the manual recording of orders, the manual computations that cause computation errors, 
+and the duplication of orders that might lead to loss.
+
+3. Objective of the system
+ - It should accept and record printing orders
+- The system should eliminate manual recording by automatically recording the number of pages printed and computing the total cost.
+ - The system should calculate the printing cost based on the type of print quality:
+	- Black and White – PHP 2.00 per page
+	- Colored – PHP 5.00 per page
+	- Photo Paper – PHP 20.00 per page
+- It should allow users to view existing printing orders.
+ -The system should allow retrieval of specific order information when needed.
+
+4. Users
+The Users of the system are:
+ - The owner (monitors orders and income summaries.)
+ - The cashier (records customer printing orders and processes payments)
+ - The clients (customers who request printing services.)
